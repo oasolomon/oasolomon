@@ -18,8 +18,8 @@ I am also a software engineer with 4+ years of experience.
 
 - **Based in:** Fargo, ND, USA
 - **Research/Expertise:** Machine Learning, Deep Learning, Computer Vision, Software Engineering, DevOps
-- **Email:** owusuansahsolomon39@gmail.com
-- **CV:** [Download CV](https://drive.google.com/file/d/1qX3EMPsnfce_Tw-jFDH5qVIIIl6tP2XV/view?usp=sharing)
+- **Email:** solomon.owusu.1@ndsu.edu
+- **CV:** [Download CV](https://oasolomon.vercel.app/SolomonOwusuAnsahCV.pdf)
   
 
 ## Tech Stack
@@ -42,6 +42,6 @@ I am also a software engineer with 4+ years of experience.
 [![dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/oasolomon)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/solomon-owusu-ansah)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://oasolomon.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:owusuansahsolomon39@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:solomon.owusu.1@ndsu.edu)
 
 *Always open to interesting conversations and new opportunities!*
